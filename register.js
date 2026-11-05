@@ -169,8 +169,6 @@ async function handleRegistration(event, userType) {
     const value = urlParams.get(param);
     if (value) dataObj[param] = value;
   });
-  dataObj.landing_page = window.location.pathname;
-  dataObj.referrer = document.referrer || '';
 
   if (capturedLocation) {
     dataObj.latitude = parseFloat(capturedLocation.lat);
