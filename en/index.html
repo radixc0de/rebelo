@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <script src="../lang-init.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="page_title_index">Rebelo | Delivery, Taxi & Car Rental in Tunisia, Algeria & Libya</title>
+    <meta name="description" data-i18n="meta_desc_index"
+        content="Rebelo is a super-app for food delivery, taxi rides, car rental and parcel shipping in Tunisia, Algeria and Libya. Join as a courier, driver, partner or rental agency." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com 'unsafe-inline'; style-src 'self' https://fonts.googleapis.com https://unpkg.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.tile.openstreetmap.org; connect-src 'self' https://registration-backend.dsridha.workers.dev; frame-src 'none'; object-src 'none'; base-uri 'self'" />
+    <meta name="theme-color" content="#E53935" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="canonical" href="https://rebelo.cc/en/" />
+    <link rel="alternate" hreflang="ar" href="https://rebelo.cc/" />
+    <link rel="alternate" hreflang="en" href="https://rebelo.cc/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://rebelo.cc/" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rebelo" />
+    <meta property="og:title" content="Rebelo | Delivery, Taxi &amp; Car Rental in Tunisia, Algeria &amp; Libya" />
+    <meta property="og:description" content="Rebelo is a super-app for food delivery, taxi rides, car rental and parcel shipping in Tunisia, Algeria and Libya. Join as a courier, driver, partner or rental agency." />
+    <meta property="og:url" content="https://rebelo.cc/en/" />
+    <meta property="og:image" content="https://rebelo.cc/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Rebelo — Delivery, Taxi & Car Rental" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_AR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rebelo | Delivery, Taxi &amp; Car Rental in Tunisia, Algeria &amp; Libya" />
+    <meta name="twitter:description" content="Rebelo is a super-app for food delivery, taxi rides, car rental and parcel shipping in Tunisia, Algeria and Libya. Join as a courier, driver, partner or rental agency." />
+    <meta name="twitter:image" content="https://rebelo.cc/og-image.png" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://rebelo.cc/#organization",
+      "name": "Rebelo",
+      "alternateName": "ريبيلو",
+      "url": "https://rebelo.cc/",
+      "logo": "https://rebelo.cc/logo.png",
+      "description": "Rebelo is a super-app for food delivery, taxi rides, car rental and parcel shipping in Tunisia, Algeria and Libya.",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Tunisia"
+        },
+        {
+          "@type": "Country",
+          "name": "Algeria"
+        },
+        {
+          "@type": "Country",
+          "name": "Libya"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@rebelo.cc",
+        "availableLanguage": [
+          "ar",
+          "en"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://rebelo.cc/#website",
+      "url": "https://rebelo.cc/",
+      "name": "Rebelo",
+      "alternateName": "ريبيلو",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://rebelo.cc/#organization"
+      }
+    }
+  ]
+}
+    </script>
+</head>
+
+<body>
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Cookie consent">
+    <span data-i18n="cookie_text">We use localStorage to remember your language preference and draft form data. By continuing, you consent to this.</span>
+    <button id="cookie-accept" class="cookie-btn" data-i18n="cookie_btn">Accept</button>
+  </div>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <div class="nav-logo">
+                <span class="logo-dot"></span><span class="logo-r">R</span><span class="logo-rest">ebelo</span>
+            </div>
+
+            <div class="nav-links" id="nav-links">
+                <a href="register-delivery.html" class="nav-link">
+                    <img src="../icon_delivery_real.webp" alt="Courier icon" class="nav-icon"> <span data-i18n="nav_courier">Become a Courier</span>
+                </a>
+                <a href="register-taxi.html" class="nav-link">
+                    <img src="../icon_taxi_real.webp" alt="Taxi icon" class="nav-icon"> <span data-i18n="nav_driver">Drive with Us</span>
+                </a>
+                <a href="register-partner.html" class="nav-link nav-link-cta">
+                    <img src="../icon_partner_real.webp" alt="Partner icon" class="nav-icon"> <span data-i18n="nav_partner">Partner with Us</span>
+                </a>
+                <a href="register-car-rental.html" class="nav-link">
+                    <img src="../icon_car_rental_real.webp" alt="Car Rental icon" class="nav-icon"> <span data-i18n="nav_carrental">List Your Fleet</span>
+                </a>
+                <select id="lang-select" class="lang-select"></select>
+            </div>
+
+            <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav-mobile" id="nav-mobile">
+            <a href="register-delivery.html"><img src="../icon_delivery_real.webp" alt="Courier icon" class="nav-icon"> <span
+                    data-i18n="nav_courier">Become a Courier</span></a>
+            <a href="register-taxi.html"><img src="../icon_taxi_real.webp" alt="Taxi icon" class="nav-icon"> <span
+                    data-i18n="nav_driver">Drive with Us</span></a>
+            <a href="register-partner.html"><img src="../icon_partner_real.webp" alt="Partner icon" class="nav-icon"> <span
+                    data-i18n="nav_partner">Partner with Us</span></a>
+            <a href="register-car-rental.html"><img src="../icon_car_rental_real.webp" alt="Car Rental icon" class="nav-icon"> <span
+                    data-i18n="nav_carrental">List Your Fleet</span></a>
+            <div class="lang-mobile-bar">
+                <select id="lang-select-mobile" class="lang-select"></select>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span data-i18n="hero_title1">One app</span><br />
+                <span class="gradient-text" data-i18n="hero_title2">for delivery, taxi & car rental.</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero_sub"><strong><span style='color: var(--brand-light);'>Rebelo</span></strong> food delivery, taxi rides, car rental & parcel shipping,<br class='break-lg'/>all in one seamless global experience.</p>
+
+            <div class="cta-group">
+                <a href="#join" class="btn-primary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                        <path d="M13.73 21a2 2 0 01-3.46 0" />
+                    </svg>
+                    <span data-i18n="hero_cta1">Get Started</span>
+                </a>
+                <a href="#services" class="btn-ghost">
+                    <span data-i18n="hero_cta2">Explore Services</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="store-badges">
+                <div class="store-badge coming">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M3.18 23.76c.3.17.63.24.97.24.34 0 .69-.09 1.01-.28L17 16.94l-3.07-3.07-10.75 9.89zM21.4 10.63l-3.13-1.8-3.43 3.43 3.43 3.43 3.14-1.82c.9-.52.9-1.72 0-2.24z" />
+                        <path d="M2.04 1.26A1.02 1.02 0 001 2.3v19.4c0 .65.37 1.2.9 1.5L14.63 12 2.04 1.26z" />
+                        <path
+                            d="M17.1 5.03L5.16.28C4.84.09 4.5 0 4.15 0c-.34 0-.67.07-.97.24L16.34 13.06 19.41 10l-2.31-4.97z" />
+                    </svg>
+                    <div><small data-i18n="hero_store">Coming soon on</small><strong>Google Play</strong></div>
+                </div>
+                <div class="store-badge coming">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                    </svg>
+                    <div><small data-i18n="hero_store">Coming soon on</small><strong>App Store</strong></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-mockup-wrap">
+                <img src="../app_mockup.webp" alt="Rebelo App" class="hero-mockup-img" loading="eager" />
+                <div class="phone-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-inner">
+            <div class="section-label" data-i18n="eco_label">The Ecosystem</div>
+            <h2 class="section-title"><span data-i18n="eco_title1">All Services.</span><br /><span
+                    class="gradient-text" data-i18n="eco_title2">One Platform.</span></h2>
+            <p class="section-subtitle" data-i18n="eco_sub"><span style='color: var(--brand-light);'>Rebelo</span> connects customers, partners, couriers, taxi drivers and car rental agencies through dedicated, purpose-built applications.</p>
+
+            <div class="services-grid">
+                <div class="service-block" id="svc-partner">
+                    <div class="service-icon-wrap">
+                        <img src="../icon_partner_real.webp" alt="Rebelo Partner App" class="service-icon-img" loading="lazy">
+                    </div>
+                    <div class="service-tag" data-i18n="eco_tag_partner">For Businesses</div>
+                    <h3 data-i18n="eco_app_partner">Partner App</h3>
+                    <p data-i18n="eco_desc_partner">Restaurants, grocery stores and retail shops. Manage your menu, receive orders and reach thousands of new customers without worrying about delivery logistics.</p>
+                    <a href="register-partner.html" class="service-cta" data-i18n="eco_cta_partner">Register your store →</a>
+                </div>
+
+                <div class="service-block" id="svc-delivery">
+                    <div class="service-icon-wrap">
+                        <img src="../icon_delivery_real.webp" alt="Rebelo Delivery App" class="service-icon-img" loading="lazy">
+                    </div>
+                    <div class="service-tag" data-i18n="eco_tag_courier">For Couriers</div>
+                    <h3 data-i18n="eco_app_courier">Delivery App</h3>
+                    <p data-i18n="eco_desc_courier">Accept delivery orders in your zone, navigate efficiently and collect payment directly from customers in cash. Full control, zero middleman.</p>
+                    <a href="register-delivery.html" class="service-cta" data-i18n="eco_cta_courier">Become a courier →</a>
+                </div>
+
+                <div class="service-block" id="svc-taxi">
+                    <div class="service-icon-wrap">
+                        <img src="../icon_taxi_real.webp" alt="Rebelo Taxi App" class="service-icon-img" loading="lazy">
+                    </div>
+                    <div class="service-tag" data-i18n="eco_tag_taxi">For Drivers</div>
+                    <h3 data-i18n="eco_app_taxi">Taxi App</h3>
+                    <p data-i18n="eco_desc_taxi">Go online in seconds and connect with passengers nearby. Riders pay you directly in cash at the end of each trip no delays, no deductions.</p>
+                    <a href="register-taxi.html" class="service-cta" data-i18n="eco_cta_taxi">Drive with us →</a>
+                </div>
+
+                <div class="service-block" id="svc-car-rental">
+                    <div class="service-icon-wrap">
+                        <img src="../icon_car_rental_real.webp" alt="Rebelo Rental App" class="service-icon-img" loading="lazy">
+                    </div>
+                    <div class="service-tag" data-i18n="eco_tag_carrental">For Agencies</div>
+                    <h3 data-i18n="eco_app_carrental">Rental App</h3>
+                    <p data-i18n="eco_desc_carrental">List your fleet of vehicles from city cars to SUVs and luxury. Receive bookings directly from customers across multiple countries.</p>
+                    <a href="register-car-rental.html" class="service-cta" data-i18n="eco_cta_carrental">List your fleet →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Countries Section -->
+    <section class="countries" id="countries">
+        <div class="section-inner">
+            <div class="section-label">Markets</div>
+            <h2 class="section-title">Rebelo near you<br /><span class="gradient-text">Tunisia · Algeria · Libya</span></h2>
+            <p class="section-subtitle">Choose your country to see how to join, available cities and answers to common questions.</p>
+            <div class="country-grid">
+                <a class="country-card" href="/en/tunisia/" hreflang="en">
+                    <span class="country-flag" aria-hidden="true">🇹🇳</span>
+                    <strong>Tunisia</strong>
+                    <span>Work with Rebelo in Tunisia</span>
+                    <em>View country page →</em>
+                </a>
+                <a class="country-card" href="/en/algeria/" hreflang="en">
+                    <span class="country-flag" aria-hidden="true">🇩🇿</span>
+                    <strong>Algeria</strong>
+                    <span>Work with Rebelo in Algeria</span>
+                    <em>View country page →</em>
+                </a>
+                <a class="country-card" href="/en/libya/" hreflang="en">
+                    <span class="country-flag" aria-hidden="true">🇱🇾</span>
+                    <strong>Libya</strong>
+                    <span>Work with Rebelo in Libya</span>
+                    <em>View country page →</em>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section class="notify-section" id="join">
+        <div class="notify-card">
+            <div class="notify-glow"></div>
+            <div class="notify-content">
+                <div class="notify-icon">🌍</div>
+                <h2 data-i18n="join_title">Start with <span style='color: var(--brand-light);'>Rebelo</span> Today</h2>
+                <p data-i18n="join_sub">Choose your role and register now to get access to the platform and start earning.</p>
+                <div class="pre-prod-options">
+                    <a href="register-delivery.html" class="pre-prod-btn delivery">
+                        <img src="../icon_delivery_real.webp" alt="" class="pp-img" loading="lazy">
+                        <div>
+                            <div class="pp-text" data-i18n="nav_courier">Become a Courier</div>
+                            <div class="pp-sub" data-i18n="join_d_sub">Deliver & earn in your city</div>
+                        </div>
+                    </a>
+                    <a href="register-taxi.html" class="pre-prod-btn taxi">
+                        <img src="../icon_taxi_real.webp" alt="" class="pp-img" loading="lazy">
+                        <div>
+                            <div class="pp-text" data-i18n="nav_driver">Drive with Us</div>
+                            <div class="pp-sub" data-i18n="join_t_sub">Connect with passengers nearby</div>
+                        </div>
+                    </a>
+                    <a href="register-partner.html" class="pre-prod-btn partner">
+                        <img src="../icon_partner_real.webp" alt="" class="pp-img" loading="lazy">
+                        <div>
+                            <div class="pp-text" data-i18n="nav_partner">Partner with Us</div>
+                            <div class="pp-sub" data-i18n="join_p_sub">Reach thousands of new customers</div>
+                        </div>
+                    </a>
+                    <a href="register-car-rental.html" class="pre-prod-btn car-rental">
+                        <img src="../icon_car_rental_real.webp" alt="" class="pp-img" loading="lazy">
+                        <div>
+                            <div class="pp-text" data-i18n="nav_carrental">List Your Fleet</div>
+                            <div class="pp-sub" data-i18n="join_cr_sub">Register your rental agency</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="nav-logo">
+                    <span class="logo-dot"></span><span class="logo-r">R</span><span class="logo-rest">ebelo</span>
+                </div>
+                <p class="footer-tagline" data-i18n="footer_tagline">The Super-App for Food, Taxi, Delivery & Car Rental.</p>
+            </div>
+            <div class="footer-links">
+                <a href="privacy-policy.html" data-i18n="f_link_privacy">Privacy Policy</a>
+                <a href="terms-of-service.html" data-i18n="f_link_terms">Terms of Service</a>
+                <a href="register-taxi.html" data-i18n="f_link_taxi">Taxi Drivers</a>
+                <a href="register-delivery.html" data-i18n="f_link_couriers">Couriers</a>
+                <a href="register-partner.html" data-i18n="f_link_partners">Partners</a>
+                <a href="register-car-rental.html" data-i18n="f_link_carrental">Car Rental</a>
+                <a href="mailto:support@rebelo.cc" data-i18n="f_link_contact">Contact Us</a>
+            
+                <a href="/en/tunisia/">Tunisia</a>
+                <a href="/en/algeria/">Algeria</a>
+                <a href="/en/libya/">Libya</a>
+                <a href="account-deletion.html">Account Deletion</a></div>
+
+        </div>
+    </footer>
+
+    <script src="../i18n.js"></script>
+    <script src="../main.js"></script>
+</body>
+
+</html>

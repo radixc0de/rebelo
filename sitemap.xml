@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://rebelo.cc/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/tunisia/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://rebelo.cc/tunisia/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/tunisia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/tunisia/" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/tunisia/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-TN" href="https://rebelo.cc/tunisia/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/tunisia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/tunisia/" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/algeria/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://rebelo.cc/algeria/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/algeria/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/algeria/" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/algeria/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-DZ" href="https://rebelo.cc/algeria/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/algeria/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/algeria/" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/libya/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar-LY" href="https://rebelo.cc/libya/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/libya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/libya/" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/libya/</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar-LY" href="https://rebelo.cc/libya/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/libya/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/libya/" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/register-delivery.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-delivery.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-delivery.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-delivery.html" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/register-delivery.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-delivery.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-delivery.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-delivery.html" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/register-taxi.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-taxi.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-taxi.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-taxi.html" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/register-taxi.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-taxi.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-taxi.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-taxi.html" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/register-partner.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-partner.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-partner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-partner.html" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/register-partner.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-partner.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-partner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-partner.html" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/register-car-rental.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-car-rental.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-car-rental.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-car-rental.html" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/register-car-rental.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/register-car-rental.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/register-car-rental.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/register-car-rental.html" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/privacy-policy.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/privacy-policy.html" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/privacy-policy.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/privacy-policy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/privacy-policy.html" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/terms-of-service.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/terms-of-service.html" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/terms-of-service.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/terms-of-service.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/terms-of-service.html" />
+  </url>
+
+  <url>
+    <loc>https://rebelo.cc/account-deletion.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/account-deletion.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/account-deletion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/account-deletion.html" />
+  </url>
+  <url>
+    <loc>https://rebelo.cc/en/account-deletion.html</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rebelo.cc/account-deletion.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rebelo.cc/en/account-deletion.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rebelo.cc/account-deletion.html" />
+  </url>
+
+</urlset>
