@@ -151,6 +151,7 @@
   ]
 }
   </script>
+  <noscript><style>.c-role-pick{display:none}</style></noscript>
 </head>
 <body>
   <a class="c-skip" href="#main">انتقل إلى المحتوى</a>
@@ -173,8 +174,17 @@
           <span class="c-eyebrow">● متاح للتسجيل — الجزائر</span>
         <h1>اعمل مع <span class="accent">ريبيلو</span> في الجزائر</h1>
           <p class="lead">ريبيلو تتوسّع في الجزائر. سجّل كمندوب توصيل في الجزائر العاصمة، وهران، قسنطينة وغيرها، أو انضم كسائق تاكسي، شريك تجاري، أو وكالة تأجير سيارات. التسجيل مجاني والدفع نقداً.</p>
+          <div class="c-role-pick">
+            <span class="c-role-pick-label">أنا</span>
+            <select id="c-role-select" class="c-role-select" data-role-select aria-label="اختر دورك">
+              <option value="courier">مندوب توصيل</option>
+              <option value="taxi">سائق تاكسي</option>
+              <option value="partner">شريك تجاري / متجر</option>
+              <option value="rental">وكالة تأجير سيارات</option>
+            </select>
+          </div>
           <div class="c-actions">
-            <a class="c-btn primary" data-register data-role="courier" data-country="dz" href="/register-delivery.html?country=dz">سجّل كمندوب توصيل</a>
+            <a class="c-btn primary" data-dynamic-cta data-register data-role="courier" data-country="dz" href="/register-delivery.html?country=dz">سجّل كمندوب توصيل</a>
             <a class="c-btn ghost" href="#roles">استكشف الأدوار</a>
           </div>
         </div>
@@ -342,7 +352,7 @@
         <h2>انضم إلى ريبيلو في الجزائر</h2>
         <p>سجّل اليوم، وسيتواصل معك فريق ريبيلو لتأكيد بياناتك وتفعيل حسابك.</p>
         <div class="c-actions">
-          <a class="c-btn primary" data-register data-role="courier" data-country="dz" href="/register-delivery.html?country=dz">ابدأ التسجيل</a>
+          <a class="c-btn primary" data-dynamic-cta data-register data-role="courier" data-country="dz" href="/register-delivery.html?country=dz">ابدأ التسجيل</a>
           <a class="c-btn ghost" href="/">تصفح الخدمات</a>
         </div>
       </div>
@@ -363,7 +373,7 @@
   </footer>
 
   <div class="c-sticky">
-    <a class="c-btn primary" data-register data-role="courier" data-country="dz" href="/register-delivery.html?country=dz">سجّل كمندوب توصيل</a>
+    <a class="c-btn primary" data-dynamic-cta data-register data-role="courier" data-country="dz" href="/register-delivery.html?country=dz">سجّل كمندوب توصيل</a>
   </div>
 
   <script src="/country.js" defer></script>

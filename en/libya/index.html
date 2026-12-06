@@ -151,6 +151,7 @@
   ]
 }
   </script>
+  <noscript><style>.c-role-pick{display:none}</style></noscript>
 </head>
 <body>
   <a class="c-skip" href="#main">Skip to content</a>
@@ -173,8 +174,17 @@
           <span class="c-eyebrow">● Open for registration — Libya</span>
         <h1>Work with <span class="accent">Rebelo</span> in Libya</h1>
           <p class="lead">Join Rebelo in Libya: deliver orders, drive passengers with your taxi, list your store as a partner, or register your car rental agency. Registration is free and payouts are in cash.</p>
+          <div class="c-role-pick">
+            <span class="c-role-pick-label">I am</span>
+            <select id="c-role-select" class="c-role-select" data-role-select aria-label="Choose your role">
+              <option value="courier">Courier</option>
+              <option value="taxi">Taxi driver</option>
+              <option value="partner">Store partner</option>
+              <option value="rental">Car rental agency</option>
+            </select>
+          </div>
           <div class="c-actions">
-            <a class="c-btn primary" data-register data-role="courier" data-country="ly" href="/en/register-delivery.html?country=ly">Register as a courier</a>
+            <a class="c-btn primary" data-dynamic-cta data-register data-role="courier" data-country="ly" href="/en/register-delivery.html?country=ly">Register as a courier</a>
             <a class="c-btn ghost" href="#roles">Explore roles</a>
           </div>
         </div>
@@ -336,7 +346,7 @@
         <h2>Start with Rebelo in Libya</h2>
         <p>Register today and the Rebelo team will contact you to confirm your details and activate your account.</p>
         <div class="c-actions">
-          <a class="c-btn primary" data-register data-role="courier" data-country="ly" href="/en/register-delivery.html?country=ly">Start registration</a>
+          <a class="c-btn primary" data-dynamic-cta data-register data-role="courier" data-country="ly" href="/en/register-delivery.html?country=ly">Start registration</a>
           <a class="c-btn ghost" href="/en/">Browse services</a>
         </div>
       </div>
@@ -357,7 +367,7 @@
   </footer>
 
   <div class="c-sticky">
-    <a class="c-btn primary" data-register data-role="courier" data-country="ly" href="/en/register-delivery.html?country=ly">Register as a courier</a>
+    <a class="c-btn primary" data-dynamic-cta data-register data-role="courier" data-country="ly" href="/en/register-delivery.html?country=ly">Register as a courier</a>
   </div>
 
   <script src="/country.js" defer></script>

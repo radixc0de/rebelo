@@ -211,6 +211,74 @@ a { color: inherit; }
   margin-bottom: 30px;
 }
 
+.c-role-pick {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 5px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.c-role-pick:focus-within {
+  border-color: rgba(255, 82, 82, 0.55);
+  box-shadow: 0 0 0 3px rgba(229, 57, 53, 0.14);
+}
+
+.c-role-pick::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: 14px;
+  top: 50%;
+  width: 0;
+  height: 0;
+  transform: translateY(-50%);
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 5px solid var(--muted);
+  pointer-events: none;
+}
+
+.c-role-pick-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--faint);
+  white-space: nowrap;
+}
+
+.c-role-select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 6px 4px;
+  padding-inline: 4px 18px;
+  cursor: pointer;
+  outline: none;
+}
+
+.c-role-select option {
+  background: #1a1a22;
+  color: #fff;
+}
+
+.c-btn.primary.is-updated {
+  animation: c-role-pulse 0.45s ease;
+}
+
+@keyframes c-role-pulse {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1px) scale(1.015); }
+}
+
 .c-btn {
   display: inline-flex;
   align-items: center;
@@ -574,6 +642,8 @@ a { color: inherit; }
   .c-hero { padding-top: 44px; }
   .c-nav-cta { display: none; }
   .c-hero-media { width: min(100%, 210px); }
+  .c-role-pick { display: flex; width: 100%; }
+  .c-role-select { flex: 1; min-width: 0; }
   .c-actions .c-btn { width: 100%; }
   .c-grid-4 { grid-template-columns: 1fr; }
   .c-sticky { display: block; }
@@ -582,7 +652,8 @@ a { color: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto; }
-  .c-btn, .c-role-list a, .c-nav-cta, .c-hero-card, .c-hero-img { transition: none; }
+  .c-btn, .c-role-list a, .c-nav-cta, .c-hero-card, .c-hero-img, .c-role-pick { transition: none; }
   .c-hero-media, .c-hero-media::before { animation: none; }
   .c-hero-img { transform: none; }
+  .c-btn.primary.is-updated { animation: none; }
 }
