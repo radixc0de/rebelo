@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://rebelo.cc/sitemap.xml
+Sitemap: https://rebelo.cc/sitemap.txt
